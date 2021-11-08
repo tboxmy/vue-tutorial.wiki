@@ -231,3 +231,14 @@ At this point, the table for Products is empty. Lets create an array of data and
     },
 
 Run the application and ensure dummy data is displayed.
+
+# Exercise 1
+
+Practise to create a new component, calling function within component, add layout of form fields, creating a route and applying a link with route.
+
+1. Create a new component named Login.vue. This will contain a form to enter username, password and a button "Submit".
+2. Add a route /login named as login.
+3. Add a link to the right of the navigation bar with the text "Login". Where when clicked, it routes to /login.
+4. In component Login.vue, when user clicks button "Submit", call the windows Alert function to display the username that was keyed in.
+
+
