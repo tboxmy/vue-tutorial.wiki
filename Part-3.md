@@ -22,7 +22,8 @@ npm install --save vue-router
 ``
 Create the file /src/router/index.js. If the folder doesn't exist, create one. Add the following content
 
-`import { createWebHistory, createRouter } from "vue-router";
+``
+import { createWebHistory, createRouter } from "vue-router";
 import Products from "@/components/Products.vue";
 
 const routes = [
@@ -46,7 +47,7 @@ const router = createRouter({
 });
 
 export default router;
-`
+``
 
 
 Edit/add src/main.js 
