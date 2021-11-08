@@ -15,3 +15,9 @@ Display log by tag ID
 ``
 show part1 clone https://github.com/tboxmy/vue-tutorial.git
 ``
+
+Edit code as a new branch for Part 1
+
+``
+git checkout tags/part1 -b mybranch
+``
