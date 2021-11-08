@@ -70,7 +70,7 @@ Edit src/App.vue. Remove mention of Products, then replace <template> with follo
       </div>  
     </template>
 
-
+Run the application and notice the default route is to the alias /products
 
 
 
