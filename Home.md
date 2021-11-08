@@ -1,1 +1,1 @@
-Welcome to the vue-tutorial wiki!
+VUE basic tutorial
