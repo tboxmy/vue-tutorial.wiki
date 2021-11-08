@@ -111,7 +111,7 @@ If username was declared as a variable or constant. Every params must be specifi
 
     const username = 'tboxmy
     
-    router.push({ name: 'second', params: {username})
+    router.push({ name: 'second', params: {username} })
 
 Or using path instead of name 
 `
