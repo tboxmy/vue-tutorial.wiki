@@ -241,4 +241,9 @@ Practise to create a new component, calling function within component, add layou
 3. Add a link to the right of the navigation bar with the text "Login". Where when clicked, it routes to /login.
 4. In component Login.vue, when user clicks button "Submit", call the windows Alert function to display the username that was keyed in.
 
+# Use Font Awesome icons
+
+Font Awesome is a toolkit to provide standard fonts and icons based on CSS. The package Font Awesome Free is available for use as SIL Open Font License 1.1, Creative Commons Attribution 4.0 and MIT License. There is an alternative package that requires a fee for its use. 
+
+To add notes and exercise.
 
