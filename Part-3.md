@@ -203,7 +203,7 @@ Run the application and notice the clean navigation bar. Our Products table is n
 
 ## Load dummy data in Products component
 
-At this point, the table for Products is empty. Lets create an array of data and pass its values into the table. Edit /src/components/Products.vue, and within the <scripts> delete prop and its contents. Replace it with the following
+At this point, the table for Products is empty. Lets create an array of data and pass its values into the table. Edit /src/components/Products.vue, and within the `<scripts>` delete prop and its contents. Replace it with the following
 
     data(){
       return {
