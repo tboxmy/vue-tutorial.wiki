@@ -57,7 +57,7 @@ Edit/add src/main.js
       .use(router)
       .mount("#app");
 
-Edit src/App.vue
+Edit src/App.vue. Remove mention of Products, then replace <template> with following
 
     <template>
      <div id="app">
