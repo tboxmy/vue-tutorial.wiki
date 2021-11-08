@@ -35,7 +35,7 @@ To link to this route
 
 ## Steps to declare a route
 
-In /src/router.js OR /src/router/index.js
+In /src/router.js OR /src/router/index.js do the following 3 steps.
 
 1. Import vue-router
 `import { createRouter, createWebHistory } from 'vue-router'`
