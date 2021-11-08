@@ -2,7 +2,6 @@ Purpose of this tutorial is to learn basic Vue programming. It is assume that yo
 
 # What is VUE?
 
-# References
 
-[git]
+
 
