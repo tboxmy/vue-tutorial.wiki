@@ -38,10 +38,9 @@ To link to this route
 In /src/router.js OR /src/router/index.js
 
 1. Import vue-router
+`import { createRouter, createWebHistory } from 'vue-router'`
 
-    import { createRouter, createWebHistory } from 'vue-router'
-
-2. Import target component or view.
+2. Import target component or view
 
     import News from './views/News.vue'
     import Body from './views/Body.vue'
