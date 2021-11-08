@@ -20,6 +20,34 @@ In Vue the package vue-router must installed. Then the file router.js or a folde
 ``
 npm install --save vue-router
 ``
+Create the file /src/router/index.js. If the folder doesn't exist, create one. Add the following content
+
+`import { createWebHistory, createRouter } from "vue-router";
+import Products from "@/components/Products.vue";
+
+const routes = [
+  {
+    path: "/",
+    alias: "/products",
+    name: "Products",
+    component: Products,
+  },
+  {
+    path: "/login",
+    name: "Login",
+    component: Login,
+    props: true,
+  },
+];
+
+const router = createRouter({
+  history: createWebHistory(),
+  routes,
+});
+
+export default router;
+`
+
 
 Edit/add src/main.js 
 
