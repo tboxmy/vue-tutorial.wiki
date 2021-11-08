@@ -15,7 +15,24 @@ Completed part 1 and part 2 (refer to [tutorial](https://tboxmy.blogspot.com/202
 
 Routers provide URL configurations for our application. E.g. a user through a web browser can be directed to /login, /products, /product/210, /product/210/edit or /home. 
 
-In Vue the package vue-router must installed. Then the file router.js or a folder can be used to configure where each url is to perform its operation.
+By default, it is possible to create a simple router for a small Vue application. The official [Vue Router](https://github.com/vuejs/vue-router-next) package is MIT licensed, which is open sourced and is installed as package named vue-router to provide wider number of router capabilities. Then the file router.js or a folder can be used to configure where each url is to perform its operation.
+
+Each route default name is `default`, unless provided with a name. An example to declare a route with the name user.
+
+    const routes = [
+      {
+        path: '/user/:username',
+        name: 'user',
+        component: User
+      }
+    ]
+
+To link to this route
+
+    <router-link :to="{ name: 'user', params: { username: 'tboxmy' }}">
+      User
+    </router-link>
+
 
 ## Installation
 
