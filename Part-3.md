@@ -18,7 +18,7 @@ In Vue the package vue-router must installed. Then the file router.js or a folde
 ## Installation
 
 ``
-npm install --save vue-router
+npm install --save vue-router@4
 ``
 Create the file /src/router/index.js. If the folder doesn't exist, create one. Add the following content
 
