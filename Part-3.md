@@ -31,16 +31,16 @@ Edit/add src/main.js
 
 Edit src/App.vue
 
-        <template>
-          <div id="app">
-            <NavbarRow />      
-            <div class="container mt-3">
-              <div class="row">
-                <router-view />
-              </div>
-            </div>  
-          </div>  
-        </template>
+    <template>
+     <div id="app">
+        <NavbarRow />      
+        <div class="container mt-3">
+        <div class="row">
+           <router-view />
+        </div>
+        </div>  
+      </div>  
+   </template>
 
 
 
