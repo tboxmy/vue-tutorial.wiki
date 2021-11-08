@@ -43,12 +43,12 @@ import { createRouter, createWebHistory } from 'vue-router'
 ``
 
 2. Import target component or view.
-``
     import News from './views/News.vue'
     import Body from './views/Body.vue'
     import Highlight from './views/Highlight.vue'
-``
+
 3. Declare the route and its name.
+
 export const router = createRouter({
   history: createWebHistory(),
   routes: [
