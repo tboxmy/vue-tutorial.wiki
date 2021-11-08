@@ -55,15 +55,15 @@ In /src/router.js OR /src/router/index.js
               path: '/',
               components: {
                 default: News,
-                a: Body,
-                b: Highlight,
+                second: Body,
+                third: Highlight,
               },
             },
             {
               path: '/highlights',
               components: {
                 default: Highlight,
-                a: News,
+                second: News,
               },
             },
           ],
@@ -75,6 +75,24 @@ In /src/router.js OR /src/router/index.js
 
         createApp(App).use(router)
         .mount('#app')
+
+5. Apply the route to a component OR to /src/App.js
+
+        <template>
+          <h1>Route Example</h1>
+          <ul>
+            <li>
+              <router-link to="/">Home</router-link>
+            </li>
+            <li>
+              <router-link to="/highlights">Highlights</router-link>
+            </li>
+          </ul>
+          <router-view class="view one"></router-view>
+          <router-view class="view two" name="second"></router-view>
+          <router-view class="view three" name="third"></router-view>
+        </template>
+
 
 ## Installation
 
