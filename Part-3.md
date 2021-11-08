@@ -42,32 +42,32 @@ In /src/router.js OR /src/router/index.js
 
 2. Import target component or view
 
-    import News from './views/News.vue'
-    import Body from './views/Body.vue'
-    import Highlight from './views/Highlight.vue'
+        import News from './views/News.vue'
+        import Body from './views/Body.vue'
+        import Highlight from './views/Highlight.vue'
 
 3. Declare the route and its name.
 
-export const router = createRouter({
-  history: createWebHistory(),
-  routes: [
-    {
-      path: '/',
-      components: {
-        default: News,
-        a: Body,
-        b: Highlight,
-      },
-    },
-    {
-      path: '/highlights',
-      components: {
-        default: Highlight,
-        a: News,
-      },
-    },
-  ],
-})
+        export const router = createRouter({
+          history: createWebHistory(),
+          routes: [
+            {
+              path: '/',
+              components: {
+                default: News,
+                a: Body,
+                b: Highlight,
+              },
+            },
+            {
+              path: '/highlights',
+              components: {
+                default: Highlight,
+                a: News,
+              },
+            },
+          ],
+        })
 
 ## Installation
 
