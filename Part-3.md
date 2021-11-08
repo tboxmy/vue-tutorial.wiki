@@ -99,6 +99,18 @@ Parameters can be sent along with the route
 ` 
 router.push({ name: 'second', params: {username: 'tboxmy'})
 `
+
+If username was declared as a variable or constant. Every params must be specified with a String or Number.
+
+    const username = 'tboxmy
+    
+    router.push({ name: 'second', params: {username})
+
+Or using path instead of name 
+`
+router.push({ path: `/user/${username}` })
+`
+
 ## Installation
 
 ``
