@@ -7,4 +7,6 @@
 
 # Pre-requisites
 
-Completed part 1 and part 2 (refer to [tutorial](https://tboxmy.blogspot.com/2021/11/building-vue-single-page-application.html)
+Completed part 1 and part 2 (refer to [tutorial](https://tboxmy.blogspot.com/2021/11/building-vue-single-page-application.html) )
+
+
