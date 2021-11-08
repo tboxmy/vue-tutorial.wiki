@@ -177,7 +177,7 @@ Run the application and notice the default route is to the alias /products
 
 ## Update Navigation bar
 
-Edit /src/components/Navigation.vue and replace with following
+Let's clean up the navigation bar to have only link to the homepage and to /products. We will expand from here later. Edit /src/components/Navigation.vue and replace with following
 
     <template>
         <div class="row">
@@ -203,7 +203,7 @@ Run the application and notice the clean navigation bar. Our Products table is n
 
 ## Load dummy data in Products component
 
-Edit /src/components/Products.vue, and within the <scripts> delete prop and its contents. Replace it with the following
+At this point, the table for Products is empty. Lets create and array and pass the values into the table. Edit /src/components/Products.vue, and within the <scripts> delete prop and its contents. Replace it with the following
 
     data(){
       return {
