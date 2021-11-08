@@ -10,4 +10,4 @@ Official documentation is available at [Vuejs](https://v3.vuejs.org/api/)
 
 # Exercise
 
-1. Read the Vue API, Global API regarding createApp and version
+1. Read the Vue API, Global API regarding createApp and version. What is the first and second parameter in createApp() ? How do you determine the Vue version in use?
