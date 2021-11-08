@@ -33,6 +33,12 @@ To link to this route
       User
     </router-link>
 
+## Steps to declare a route
+
+1. In /src/router.js OR /src/router/index.js
+``
+import { createRouter, createWebHistory } from 'vue-router'
+``
 
 ## Installation
 
