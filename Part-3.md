@@ -111,6 +111,13 @@ Or using path instead of name
 router.push({ path: `/user/${username}` })
 `
 
+## Route history
+
+A parameter is provided to indicate how many steps to go back Or forward in the web browser history stack. To go back 1 step `route.go(-1)`.
+
+To go forward 1 step `route.go(1)` or to go forward 3 steps `route.go(3)`.
+
+
 ## Installation
 
 ``
