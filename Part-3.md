@@ -40,7 +40,7 @@ Edit src/App.vue
         </div>
         </div>  
       </div>  
-   </template>
+    </template>
 
 
 
