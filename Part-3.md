@@ -9,4 +9,12 @@
 
 Completed part 1 and part 2 (refer to [tutorial](https://tboxmy.blogspot.com/2021/11/building-vue-single-page-application.html) )
 
+# Vue-router
+
+Routers provide URL configurations for our application. E.g. a user through a web browser can be directed to /login, /products, /product/210, /product/210/edit or /home. 
+
+In Vue the package vue-router must installed. Then the file router.js or a folder can be used to configure where each url is to perform its operation.
+
+
+
 
