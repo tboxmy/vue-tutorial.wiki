@@ -69,6 +69,13 @@ In /src/router.js OR /src/router/index.js do the following 3 steps.
           ],
         })
 
+Alternatively, the routes can be declared as a constant and declared its use in the router. Example where routes are declared as a separate constant.
+
+        const router = createRouter({
+          history: createWebHistory(),
+          routes,
+        });
+
 4. Use a router in the application. Edit /src/main.js
 
         import { router } from './router'
