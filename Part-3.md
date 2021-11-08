@@ -15,6 +15,10 @@ Routers provide URL configurations for our application. E.g. a user through a we
 
 In Vue the package vue-router must installed. Then the file router.js or a folder can be used to configure where each url is to perform its operation.
 
+## Installation
+
+`npm install --save vue-router`
+
 
 
 
