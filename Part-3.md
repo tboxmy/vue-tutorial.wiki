@@ -69,6 +69,13 @@ In /src/router.js OR /src/router/index.js
           ],
         })
 
+4. Use a router in the application. Edit /src/main.js
+
+        import { router } from './router'
+
+        createApp(App).use(router)
+        .mount('#app')
+
 ## Installation
 
 ``
