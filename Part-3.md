@@ -93,7 +93,12 @@ In /src/router.js OR /src/router/index.js do the following 3 steps.
           <router-view class="view three" name="third"></router-view>
         </template>
 
+In the `<router-link to="/highlights">Highlights</router-link>` it means a hyperlink where the user will be send to location `highlights`. Navigation to a link without having a hyperlink can be done as `router.push({ name: 'second'})`.
 
+Parameters can be sent along with the route 
+` 
+router.push({ name: 'second', params: {username: 'tboxmy'})
+`
 ## Installation
 
 ``
