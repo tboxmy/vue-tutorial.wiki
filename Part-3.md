@@ -7,7 +7,7 @@
 
 # Pre-requisites
 
-Completed part 1 and part 2 (refer to [tutorial](https://tboxmy.blogspot.com/2021/11/building-vue-single-page-application.html) ). Load Part 2 codes before proceeding.
+Completed part 1 and part 2 (refer to [tutorial](https://tboxmy.blogspot.com/2021/11/building-vue-single-page-application.html) ). Load Part 2 codes (its called tags in this tutorial) before proceeding.
 
 # Vue-router
 
