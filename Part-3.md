@@ -98,3 +98,26 @@ Edit /src/components/Navigation.vue and replace with following
 
 Run the application and notice the clean navigation bar. Our Products table is now missing its contents, lets some load dummy data.
 
+## Load dummy data in Products component
+
+Edit /src/components/Products.vue, and within the <scripts> delete prop and its contents. Replace it with the following
+
+    data(){
+      return {
+        msg: "My products",
+        content: "",
+        products: [
+          {
+            id: 1,
+            name: "Leather shield",
+            description: "Tough leather",
+            cost: 120 },
+          { id:2,
+            name: "Heavy Leather shield",
+            description: "Double leather layers",
+            cost: 150 },
+        ],
+      };
+    },
+
+Run the application and ensure dummy data is displayed.
