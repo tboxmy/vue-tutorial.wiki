@@ -260,6 +260,7 @@ To load only the camera icon, `import { faCamera } from "@fortawesome/free-regul
 
 fontawesome-svg-core provides the functionality, but not the icon itself.
 
+[vue-fontawesome](https://www.npmjs.com/package/@fortawesome/vue-fontawesome#get-started) integrates with Vue the capability to use fontawesome icons. 
 
 ## Installation
 
