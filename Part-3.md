@@ -272,7 +272,6 @@ npm install @fortawesome/vue-fontawesome@prerelease
 
 We can choose which packages to use within our application. For this example, we will load all of the above packages. Edit /src/main.js and add
 
-``
     import { dom, library } from "@fortawesome/fontawesome-svg-core";
     import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
     
@@ -283,7 +282,7 @@ We can choose which packages to use within our application. For this example, we
     library.add(far);
     
     dom.watch();
-``
+
 
 To add notes and exercise.
 
