@@ -14,6 +14,6 @@ Official documentation is available at [Vuejs](https://v3.vuejs.org/api/)
 
 # Tutorial 
 
-Part 1: [Basic Vue application](https://tboxmy.blogspot.com/2021/11/building-vue-single-page-application_5.html)
-Part 2: [Vue component, variables and using Bootstrap](https://tboxmy.blogspot.com/2021/11/building-vue-single-page-application.html)
-Part 3: [The router, login form and font awesome](/tboxmy/vue-tutorial/wiki/Part-3)
+- Part 1: [Basic Vue application](https://tboxmy.blogspot.com/2021/11/building-vue-single-page-application_5.html)
+- Part 2: [Vue component, variables and using Bootstrap](https://tboxmy.blogspot.com/2021/11/building-vue-single-page-application.html)
+- Part 3: [The router, login form and font awesome](/tboxmy/vue-tutorial/wiki/Part-3)
