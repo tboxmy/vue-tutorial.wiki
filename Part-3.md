@@ -184,6 +184,8 @@ Run the application and notice the default route is to the alias /products
 
 ## Update Navigation bar
 
+Here is an example of how router-link uses relative URL, instead of a route name. 
+
 Let's clean up the navigation bar to have only link to the homepage and to /products. We will expand from here later. Edit /src/components/Navigation.vue and replace with following
 
     <template>
@@ -209,6 +211,8 @@ Let's clean up the navigation bar to have only link to the homepage and to /prod
 Run the application and notice the clean navigation bar. Our Products table is now missing its contents.
 
 ## Load dummy data in Products component
+
+The function data() return variables that is used in the vue template. In the example below, msg and content are string variables. The products is an array of 2 objects. Within the template, these variables can be access like this `{{content}}`.
 
 At this point, the table for Products is empty. Lets create an array of data and pass its values into the table. Edit /src/components/Products.vue, and within the `<scripts>` delete prop and its contents. Replace it with the following
 
