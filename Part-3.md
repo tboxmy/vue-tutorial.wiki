@@ -249,7 +249,7 @@ Practise to create a new component, calling function within component, add layou
 
 Font Awesome is a toolkit to provide standard fonts and icons based on CSS. The package Font Awesome Free is available for use as SIL Open Font License 1.1, Creative Commons Attribution 4.0 and MIT License. There is an alternative package that requires a fee for its use. 
 
-Among the icons available are alias (fa-alias), bell (fa-bell), paper plane (fa-paper-plane), camera (fa-camera). The example code loads all of the icons.
+Among the icons available are address card (fa-address-card), alias (fa-alias), bell (fa-bell), paper plane (fa-paper-plane), camera (fa-camera). The example code loads all of the icons.
 - free-solid-svg-icons or fas, provide icons that are type solid which is striking.
 - free-regular-svg-icons or far, provide icons of regular type.
 There are also type light, and duotone.
@@ -283,6 +283,15 @@ We can choose which packages to use within our application. For this example, we
     
     dom.watch();
 
+## Display icons
 
-To add notes and exercise.
+In any template or view, the icons are displayed in the format `<i class="far fa-paper-plane"></i>`
+
+Lets edit /src/components/Navigation.vue and replace the text 'Products' with an icon.
+
+    <i class="far fa-address-card"></i>
+
+Run the application and Open in a browser.
+
+- To add notes and exercises.
 
