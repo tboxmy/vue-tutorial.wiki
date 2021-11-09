@@ -265,10 +265,8 @@ fontawesome-svg-core provides the functionality, but not the icon itself.
 
 Install the Font Awesome packages
 
-``
-npm install @fortawesome/fontawesome-svg-core @fortawesome/free-solid-svg-icons @fortawesome/free-regular-svg-icons
-npm install @fortawesome/vue-fontawesome@prerelease
-``
+    npm install @fortawesome/fontawesome-svg-core @fortawesome/free-solid-svg-icons @fortawesome/free-regular-svg-icons
+    npm install @fortawesome/vue-fontawesome@prerelease
 
 We can choose which packages to use within our application. For this example, we will load all of the above packages. Edit /src/main.js and add
 
