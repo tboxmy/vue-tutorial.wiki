@@ -249,5 +249,41 @@ Practise to create a new component, calling function within component, add layou
 
 Font Awesome is a toolkit to provide standard fonts and icons based on CSS. The package Font Awesome Free is available for use as SIL Open Font License 1.1, Creative Commons Attribution 4.0 and MIT License. There is an alternative package that requires a fee for its use. 
 
+Among the icons available are alias (fa-alias), bell (fa-bell), paper plane (fa-paper-plane), camera (fa-camera). The example code loads all of the icons.
+- free-solid-svg-icons or fas, provide icons that are type solid which is striking.
+- free-regular-svg-icons or far, provide icons of regular type.
+There are also type light, and duotone.
+
+Example, To load all icon of type regular, `import { far } from "@fortawesome/free-regular-svg-icons";`
+
+To load only the camera icon, `import { faCamera } from "@fortawesome/free-regular-svg-icons";` 
+
+fontawesome-svg-core provides the functionality, but not the icon itself.
+
+
+## Installation
+
+Install the Font Awesome packages
+
+``
+npm install @fortawesome/fontawesome-svg-core @fortawesome/free-solid-svg-icons @fortawesome/free-regular-svg-icons
+npm install @fortawesome/vue-fontawesome@prerelease
+``
+
+We can choose which packages to use within our application. For this example, we will load all of the above packages. Edit /src/main.js and add
+
+``
+import { dom, library } from "@fortawesome/fontawesome-svg-core";
+import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
+
+import { fas } from "@fortawesome/free-solid-svg-icons";
+library.add(fas);
+
+import { far } from "@fortawesome/free-regular-svg-icons";
+library.add(far);
+
+dom.watch();
+``
+
 To add notes and exercise.
 
