@@ -273,16 +273,16 @@ npm install @fortawesome/vue-fontawesome@prerelease
 We can choose which packages to use within our application. For this example, we will load all of the above packages. Edit /src/main.js and add
 
 ``
-import { dom, library } from "@fortawesome/fontawesome-svg-core";
-import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
-
-import { fas } from "@fortawesome/free-solid-svg-icons";
-library.add(fas);
-
-import { far } from "@fortawesome/free-regular-svg-icons";
-library.add(far);
-
-dom.watch();
+    import { dom, library } from "@fortawesome/fontawesome-svg-core";
+    import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
+    
+    import { fas } from "@fortawesome/free-solid-svg-icons";
+    library.add(fas);
+    
+    import { far } from "@fortawesome/free-regular-svg-icons";
+    library.add(far);
+    
+    dom.watch();
 ``
 
 To add notes and exercise.
