@@ -26,9 +26,9 @@ Open a web browser and apply the provided URL.
 
 # Section 1
 
-Create the folder views under /src. This is where we place our custom views.
+Create the folder views/Home under /src. This is where we place our custom view for our Homepage.
 
-Lets create the view for our Homepage. Create a file Home.vue and place these contents;
+Lets create the view for our Homepage. Create a file /src/Home/index.vue and place these contents;
 
     <template>
       <div class="home"><h1>{{title}}</h1>
