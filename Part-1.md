@@ -39,3 +39,22 @@ Lets create the view for our Homepage. Create a file Home.vue and place these co
         components: {},
       };
     </script>
+
+App.vue is the root component for our application. Edit /src/App.vue and replace contents of `<template>` and `<script>` with the following;
+
+    <template>  
+      <Home msg="Welcome"/>
+    </template>
+    
+    <script>
+    import Home from './views/Home.vue'
+
+    export default {
+      name: 'App',
+      components: {
+        Home
+      }
+    }
+    </script>
+
+
