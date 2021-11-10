@@ -1,3 +1,7 @@
+Vue 3 installation includes the following frameworks;
+
+- Babel
+- Eslint
 
 # Create Vue project
 
