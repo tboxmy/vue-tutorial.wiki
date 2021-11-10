@@ -24,7 +24,7 @@ Test the empty project
 
 Open a web browser and apply the provided URL.
 
-# Section 1
+# Creating Homepage View
 
 Create the folder views/Home under /src. This is where we place our custom view for our Homepage.
 
