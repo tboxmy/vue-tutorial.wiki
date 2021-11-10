@@ -120,4 +120,34 @@ Edit file /src/components/Products.vue and replace `<table>` with;
         </table>
     </div>
 
-Run the result 
+Run the result.
+
+# Create a Navigation bar
+
+Lets use the example code from [Bootstrap 5](https://getbootstrap.com/docs/5.0/components/navbar/). 
+
+## Create Navigation component
+
+Create a new file src/components/Navigation.vue and place its contents there.
+
+## Add Navigation bar to the view
+
+Edit /src/App.vue and replace the `<template>` contents.
+
+    <div class="container">
+      <NavbarRow />  
+      <Home title="Welcome"/>
+      <Products title="My Products" />
+    </div>
+
+In `<script>`, add
+
+    import NavbarRow from './components/Navigation'
+
+And update the component list
+
+    components: {
+      Home, Products, NavbarRow
+    }
+
+Run the result.
