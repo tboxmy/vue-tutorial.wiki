@@ -96,3 +96,28 @@ Edit the file src/main.js to import the installed bootstrap.
     import "bootstrap";
     import "bootstrap/dist/css/bootstrap.min.css";
 
+## Apply Bootstrap
+
+Edit file /src/components/Products.vue and replace `<table>` with;
+
+    <div class="row">
+        <table class="table" border=1>
+        <thead >
+            <tr class="table-primary">
+            <th scope="col">Name</th>
+            <th scope="col">Description</th>
+            <th scope="col">Cost</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr v-for="product in products" :key="product.id">
+            <td>{{ product.name }}</td>
+            <td>{{ product.description }}</td>
+            <td>{{ product.cost }}</td>
+            </tr>
+            </tbody>
+
+        </table>
+    </div>
+
+Run the result 
