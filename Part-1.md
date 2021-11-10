@@ -31,12 +31,15 @@ Create the folder views under /src. This is where we place our custom views.
 Lets create the view for our Homepage. Create a file Home.vue and place these contents;
 
     <template>
-      <div class="home"></div>
+      <div class="home">{{msg}}</div>
     </template>
     <script>
       export default {
         name: 'home',
         components: {},
+        props: {
+            msg: String
+        },
       };
     </script>
 
