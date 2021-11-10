@@ -10,7 +10,7 @@
     
     vue create helloworld
 
-Select Vue 3, using arrow keys.
+Select Vue 3, using arrow keys, then press Enter. This will start the installation process by downloading the required files.
 
     cd helloworld
 
