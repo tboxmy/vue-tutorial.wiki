@@ -39,3 +39,49 @@ Add the Products to the components.
         Home, Products
       }
 
+# Array variable
+
+Edit file /src/components/Products.vue and in `<script>` add to default the data() ;
+
+    data (){
+        return {
+          message: 'My Products',
+
+          products: [
+            {
+              id: 1,
+              name: "Leather shield",
+              description: "Tough leather",
+              cost: 120 },
+            { id:2,
+              name: "Heavy Leather shield",
+              description: "Double leather layers",
+              cost: 150 },
+            ],
+        }
+      },
+
+# Display array in a table
+
+Edit file /src/components/Products.vue and in `<template>` add after the `<h1>`;
+
+    <table border=1>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+          <th>Cost</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr v-for="product in products" :key="product.id">
+          <td>{{ product.name }}</td>
+          <td>{{ product.description }}</td>
+          <td>{{ product.cost }}</td>
+        </tr>
+        </tbody>
+
+    </table>
+
+Run the result 
+
