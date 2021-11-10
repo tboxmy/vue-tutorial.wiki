@@ -6,15 +6,9 @@ Know what is Bootstrap
 Be able to add Bootstrap
 Be able to create a Bootstrap navbar, navbar-brand, navbar-nav and form within navbar
 
-# Setting Development environment
-
-Edit file /src/main.js and add;
-
-    Vue.config.productionTip = false
-
 # Creating components
 
-This uses the style of Single File Component.
+We will use the style of Single File Component.
 
 Create the file /src/components/Products.vue and add the codes;
 
@@ -32,4 +26,16 @@ export default {
   }
 }
 </script>
+
+Edit /src/App.vue
+
+After the `<Home />`, add `<Products title="My Products" />`.
+
+After `import Home `, add `import Products from './components/Products'`
+
+Add the Products to the components.
+
+    components: {
+        Home, Products
+      }
 
