@@ -85,3 +85,14 @@ Edit file /src/components/Products.vue and in `<template>` add after the `<h1>`;
 
 Run the result 
 
+# Bootstrap
+
+## Install Bootstrap support
+
+    npm install --save @popperjs/core bootstrap
+
+Edit the file src/main.js to import the installed bootstrap.
+
+    import "bootstrap";
+    import "bootstrap/dist/css/bootstrap.min.css";
+
