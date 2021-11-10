@@ -12,20 +12,20 @@ We will use the style of Single File Component.
 
 Create the file /src/components/Products.vue and add the codes;
 
-<template>
-  <div class="products">
-      <h1>{{ title }}</h1>
-  </div>
-</template>
-<script>
-export default {
-  name: 'Products',
+    <template>
+      <div class="products">
+          <h1>{{ title }}</h1>
+      </div>
+    </template>
+    <script>
+    export default {
+      name: 'Products',
 
-  props: {
-    title: String
-  }
-}
-</script>
+      props: {
+        title: String
+      }
+    }
+    </script>
 
 Edit /src/App.vue
 
