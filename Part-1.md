@@ -31,22 +31,34 @@ Create the folder views under /src. This is where we place our custom views.
 Lets create the view for our Homepage. Create a file Home.vue and place these contents;
 
     <template>
-      <div class="home">{{msg}}</div>
+      <div class="home"><h1>{{title}}</h1>
+        {{message}}
+      </div>
     </template>
     <script>
       export default {
         name: 'home',
         components: {},
         props: {
-            msg: String
+            title: String
         },
+        data(){
+            return {
+            message: 'Hello World!'
+            }
+        },
+        methods: {
+            alertMessage(){
+            alert(this.message)
+            }
+        }
       };
     </script>
 
 App.vue is the root component for our application. Edit /src/App.vue and replace contents of `<template>` and `<script>` with the following;
 
     <template>  
-      <Home msg="Welcome"/>
+      <Home title="Welcome"/>
     </template>
     
     <script>
@@ -60,4 +72,4 @@ App.vue is the root component for our application. Edit /src/App.vue and replace
     }
     </script>
 
-
+Test the application page.
